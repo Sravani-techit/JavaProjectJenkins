@@ -1,14 +1,14 @@
 pipeline {
     agent any
     tools {
-        maven 'maven3'
+        maven 'maven'
          jdk  'jdk17'
     }
     
     stages {
         stage('take the code') {
             steps {
-               git 'https://github.com/NAGAIT7/JavaProjectJenkins.git'
+               git 'https://github.com/Sravani-techit/JavaProjectJenkins.git'
             }
         }
         stage('compile your code') {
