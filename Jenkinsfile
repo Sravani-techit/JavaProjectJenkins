@@ -2,7 +2,7 @@ pipeline {
     agent any
     tools {
         maven 'maven'
-        jdk  'jdk25'
+        jdk  'jdk'
     }
     
     stages {
